@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Приглашение на свадьбу Павла и Александры</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #fef9f5;
+            color: #5d5d5d;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Пастельная цветовая палитра */
+        :root {
+            --pastel-pink: #f8e1e7;
+            --pastel-peach: #ffd8c9;
+            --pastel-lavender: #e6e6fa;
+            --pastel-mint: #d1e9e3;
+            --pastel-beige: #f5f0e6;
+            --pastel-dusty-rose: #d8a7b1;
+            --pastel-sage: #b8c4bb;
+            --text-color: #5d5d5d;
+            --heading-color: #8a7f8d;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, rgba(248, 225, 231, 0.9) 0%, rgba(255, 216, 201, 0.8) 100%), 
+                        url('https://images.unsplash.com/photo-1465495976277-4387d4b0e4a6?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23f8e1e7' fill-opacity='0.3' fill-rule='evenodd'/%3E%3C/svg%3E");
+            opacity: 0.4;
+            z-index: 0;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            background-color: rgba(255, 255, 255, 0.85);
+            padding: 50px 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(216, 167, 177, 0.1);
+            max-width: 800px;
+            backdrop-filter: blur(5px);
+        }
+
+        .names {
+            font-family: 'Playfair Display', serif;
+            font-size: 4.2rem;
+            font-weight: 500;
+            color: var(--heading-color);
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        .ampersand {
+            font-size: 3.5rem;
+            color: var(--pastel-dusty-rose);
+            margin: 0 15px;
+            font-weight: 300;
+        }
+
+        .date {
+            font-size: 1.8rem;
+            color: var(--pastel-dusty-rose);
+            margin-bottom: 30px;
+            letter-spacing: 1px;
+            font-weight: 300;
+        }
+
+        .invitation-text {
+            font-size: 1.4rem;
+            color: var(--text-color);
+            margin-bottom: 40px;
+            font-style: italic;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.8;
+        }
+
+        /* Main Content */
+        .content-section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+            margin-bottom: 60px;
+            color: var(--heading-color);
+            position: relative;
+            font-weight: 500;
+        }
+
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(to right, var(--pastel-pink), var(--pastel-lavender));
+            margin: 15px auto 0;
+            border-radius: 3px;
+        }
+
+        .events-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+            margin-bottom: 80px;
+        }
+
+        .event-card {
+            background-color: white;
+            border-radius: 18px;
+            padding: 40px 30px;
+            box-shadow: 0 10px 30px rgba(184, 196, 187, 0.1);
+            text-align: center;
+            transition: all 0.4s ease;
+            border: 1px solid rgba(248, 225, 231, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .event-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(to right, var(--pastel-pink), var(--pastel-lavender));
+        }
+
+        .event-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 20px 40px rgba(184, 196, 187, 0.15);
+        }
+
+        .event-icon {
+            font-size: 3.2rem;
+            color: var(--pastel-dusty-rose);
+            margin-bottom: 25px;
+            height: 80px;
+            width: 80px;
+            line-height: 80px;
+            background-color: var(--pastel-beige);
+            border-radius: 50%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .event-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.9rem;
+            margin-bottom: 18px;
+            color: var(--heading-color);
+            font-weight: 500;
+        }
+
+        .event-details {
+            font-size: 1.15rem;
+            margin-bottom: 12px;
+            color: var(--text-color);
+        }
+
+        .event-time {
+            font-size: 1.7rem;
+            font-weight: 500;
+            color: var(--pastel-dusty-rose);
+            margin: 15px 0;
+            padding: 8px 20px;
+            background-color: var(--pastel-beige);
+            display: inline-block;
+            border-radius: 30px;
+        }
+
+        .location {
+            margin-top: 15px;
+            font-style: italic;
+            color: var(--pastel-sage);
+            font-size: 1.1rem;
+        }
+
+        /* Confirmation Section */
+        .confirmation-section {
+            background-color: var(--pastel-mint);
+            padding: 80px 0;
+            border-radius: 30px;
+            margin: 40px 0;
+        }
+
+        .confirmation-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .confirmation-box {
+            background-color: white;
+            padding: 50px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(184, 196, 187, 0.15);
+        }
+
+        .confirmation-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--heading-color);
+            margin-bottom: 25px;
+        }
+
+        .confirmation-text {
+            font-size: 1.2rem;
+            margin-bottom: 35px;
+            line-height: 1.7;
+            color: var(--text-color);
+        }
+
+        .deadline {
+            font-size: 1.3rem;
+            color: var(--pastel-dusty-rose);
+            font-weight: 500;
+            margin: 25px 0;
+            padding: 10px 25px;
+            background-color: var(--pastel-beige);
+            border-radius: 30px;
+            display: inline-block;
+        }
+
+        .contact-info {
+            margin-top: 30px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(216, 167, 177, 0.2);
+        }
+
+        .contact-title {
+            font-size: 1.3rem;
+            color: var(--heading-color);
+            margin-bottom: 15px;
+        }
+
+        .phone-number {
+            font-size: 1.8rem;
+            color: var(--pastel-dusty-rose);
+            font-weight: 500;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-block;
+            padding: 10px 25px;
+            background-color: var(--pastel-beige);
+            border-radius: 30px;
+            margin: 10px 0;
+        }
+
+        .phone-number:hover {
+            background-color: var(--pastel-lavender);
+            transform: translateY(-3px);
+        }
+
+        .contact-note {
+            margin-top: 15px;
+            font-style: italic;
+            color: var(--pastel-sage);
+            font-size: 1rem;
+        }
+
+        /* Confirmation Form */
+        .confirmation-form {
+            margin-top: 40px;
+            text-align: left;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: var(--heading-color);
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid rgba(216, 167, 177, 0.3);
+            border-radius: 10px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-input:focus {
+            outline: none;
+            border-color: var(--pastel-dusty-rose);
+            box-shadow: 0 0 0 3px rgba(216, 167, 177, 0.1);
+        }
+
+        .radio-group {
+            display: flex;
+            gap: 30px;
+            margin-top: 10px;
+        }
+
+        .radio-label {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .radio-input {
+            margin-right: 10px;
+            cursor: pointer;
+        }
+
+        .submit-btn {
+            background: linear-gradient(to right, var(--pastel-pink), var(--pastel-lavender));
+            color: var(--heading-color);
+            border: none;
+            padding: 16px 40px;
+            border-radius: 30px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-block;
+            margin-top: 20px;
+            box-shadow: 0 5px 15px rgba(184, 196, 187, 0.2);
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(184, 196, 187, 0.3);
+        }
+
+        /* QR Code Section */
+        .qr-section {
+            background-color: var(--pastel-beige);
+            padding: 80px 0;
+            text-align: center;
+            border-radius: 30px;
+            margin: 40px 0;
+        }
+
+        .qr-container {
+            background-color: white;
+            padding: 40px;
+            border-radius: 20px;
+            display: inline-block;
+            box-shadow: 0 10px 30px rgba(184, 196, 187, 0.1);
+            max-width: 500px;
+            width: 100%;
+        }
+
+        .qr-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            margin-bottom: 25px;
+            color: var(--heading-color);
+        }
+
+        .qr-description {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            color: var(--text-color);
+            max-width: 400px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.7;
+        }
+
+        .qr-code {
+            margin: 25px auto;
+            padding: 15px;
+            background-color: white;
+            border-radius: 15px;
+            display: inline-block;
+            border: 1px solid rgba(248, 225, 231, 0.5);
+        }
+
+        .qr-instruction {
+            margin-top: 20px;
+            font-size: 1rem;
+            color: var(--pastel-sage);
+            font-style: italic;
+        }
+
+        /* Countdown */
+        .countdown {
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .countdown-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.3rem;
+            margin-bottom: 40px;
+            color: var(--heading-color);
+        }
+
+        .countdown-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .countdown-item {
+            background-color: white;
+            padding: 25px 20px;
+            border-radius: 15px;
+            min-width: 130px;
+            box-shadow: 0 8px 20px rgba(184, 196, 187, 0.1);
+            border: 1px solid rgba(248, 225, 231, 0.3);
+        }
+
+        .countdown-number {
+            font-size: 3rem;
+            font-weight: 500;
+            color: var(--pastel-dusty-rose);
+            font-family: 'Playfair Display', serif;
+        }
+
+        .countdown-label {
+            font-size: 1rem;
+            color: var(--pastel-sage);
+            margin-top: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--pastel-sage);
+            color: white;
+            text-align: center;
+            padding: 50px 0 30px;
+            margin-top: 60px;
+            border-top-left-radius: 30px;
+            border-top-right-radius: 30px;
+        }
+
+        .footer-text {
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.8;
+        }
+
+        .heart {
+            color: var(--pastel-pink);
+            margin: 0 5px;
+        }
+
+        .copyright {
+            margin-top: 40px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        /* Floral decorations */
+        .floral-divider {
+            text-align: center;
+            margin: 40px 0;
+            color: var(--pastel-dusty-rose);
+            font-size: 2rem;
+            letter-spacing: 15px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .names {
+                font-size: 3.5rem;
+            }
+            
+            .ampersand {
+                font-size: 2.8rem;
+            }
+            
+            .hero-content {
+                padding: 40px 30px;
+            }
+            
+            .confirmation-box {
+                padding: 40px 30px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .names {
+                font-size: 2.8rem;
+            }
+            
+            .ampersand {
+                font-size: 2.2rem;
+                margin: 0 10px;
+            }
+            
+            .date {
+                font-size: 1.5rem;
+            }
+            
+            .section-title {
+                font-size: 2.3rem;
+            }
+            
+            .event-card {
+                padding: 30px 20px;
+            }
+            
+            .countdown-item {
+                min-width: 100px;
+                padding: 20px 15px;
+            }
+            
+            .countdown-number {
+                font-size: 2.5rem;
+            }
+            
+            .qr-container, .confirmation-box {
+                padding: 30px 20px;
+            }
+            
+            .phone-number {
+                font-size: 1.5rem;
+                padding: 8px 20px;
+            }
+            
+            .radio-group {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .names {
+                font-size: 2.3rem;
+            }
+            
+            .date {
+                font-size: 1.3rem;
+            }
+            
+            .invitation-text {
+                font-size: 1.2rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .events-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .countdown-container {
+                gap: 15px;
+            }
+            
+            .countdown-item {
+                min-width: 80px;
+                padding: 15px 10px;
+            }
+            
+            .countdown-number {
+                font-size: 2rem;
+            }
+            
+            .hero {
+                min-height: 90vh;
+            }
+            
+            .confirmation-title {
+                font-size: 2rem;
+            }
+            
+            .phone-number {
+                font-size: 1.3rem;
+            }
+        }
+
+        /* Animation */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-in {
+            animation: fadeInUp 0.8s ease forwards;
+        }
+
+        .delay-1 {
+            animation-delay: 0.2s;
+        }
+
+        .delay-2 {
+            animation-delay: 0.4s;
+        }
+
+        .delay-3 {
+            animation-delay: 0.6s;
+        }
+
+        /* Success Message */
+        .success-message {
+            display: none;
+            background-color: var(--pastel-mint);
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 30px;
+            text-align: center;
+            border-left: 5px solid var(--pastel-sage);
+        }
+
+        .success-icon {
+            font-size: 3rem;
+            color: var(--pastel-sage);
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content animate-in">
+            <h1 class="names">
+                Павел <span class="ampersand">&</span> Александра
+            </h1>
+            <div class="date">22 сентября 2026 года</div>
+            <p class="invitation-text">
+                Дорогие друзья и родные! С огромной радостью приглашаем вас разделить с нами самый важный день в нашей жизни
+            </p>
+            <div class="floral-divider">
+                ❦ ❦ ❦
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="content-section container">
+        <h2 class="section-title animate-in">Программа дня</h2>
+        
+        <div class="events-grid">
+            <!-- Ceremony Card -->
+            <div class="event-card animate-in delay-1">
+                <div class="event-icon">
+                    <i class="fas fa-ring"></i>
+                </div>
+                <h3 class="event-title">Регистрация брака</h3>
+                <p class="event-details">Торжественная церемония бракосочетания</p>
+                <div class="event-time">11:30</div>
+                <p class="location">Екатерининский зал</p>
+                <p class="event-details">г. Краснодар</p>
+            </div>
+            
+            <!-- Wedding Celebration Card -->
+            <div class="event-card animate-in delay-2">
+                <div class="event-icon">
+                    <i class="fas fa-glass-cheers"></i>
+                </div>
+                <h3 class="event-title">Свадебный ужин</h3>
+                <p class="event-details">Торжественный прием в нашу честь</p>
+                <div class="event-time">17:00</div>
+                <p class="location">Ресторан "Moments"</p>
+                <p class="event-details">ул. Красных Партизан 319, г. Краснодар</p>
+            </div>
+            
+            <!-- Additional Info Card -->
+            <div class="event-card animate-in delay-3">
+                <div class="event-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h3 class="event-title">Дополнительная информация</h3>
+                <p class="event-details">Дресс-код: праздничный</p>
+                <p class="event-details">Парковка для гостей предусмотрена</p>
+                <p class="event-details">Будем рады видеть вас на обоих мероприятиях</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Confirmation Section -->
+    <section class="confirmation-section container">
+        <div class="confirmation-container">
+            <div class="confirmation-box animate-in">
+                <h3 class="confirmation-title">Подтвердите ваше присутствие</h3>
+                <p class="confirmation-text">
+                    Для организации праздника нам важно знать точное количество гостей. Пожалуйста, подтвердите свое присутствие или отсутствие до указанной даты.
+                </p>
+                
+                <div class="deadline">До 1 сентября 2026 года</div>
+                
+                <!-- Confirmation Form -->
+                <div class="confirmation-form">
+                    <div class="form-group">
+                        <label class="form-label">Ваше имя и фамилия *</label>
+                        <input type="text" class="form-input" id="guestName" placeholder="Иван Иванов" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Ваш телефон *</label>
+                        <input type="tel" class="form-input" id="guestPhone" placeholder="+7 (900) 000-00-00" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Вы сможете присутствовать? *</label>
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" class="radio-input" name="attendance" value="yes" required>
+                                Да, с удовольствием приду!
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" class="radio-input" name="attendance" value="no">
+                                К сожалению, не смогу
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">На каких мероприятиях будете присутствовать?</label>
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="checkbox" class="radio-input" name="events" value="ceremony">
+                                Регистрация брака (11:30)
+                            </label>
+                            <label class="radio-label">
+                                <input type="checkbox" class="radio-input" name="events" value="reception">
+                                Свадебный ужин (17:00)
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Дополнительные пожелания или комментарии</label>
+                        <textarea class="form-input" id="guestMessage" rows="3" placeholder="Ваши пожелания, диетические ограничения и т.д."></textarea>
+                    </div>
+                    
+                    <button class="submit-btn" id="submitConfirmation">
+                        <i class="fas fa-paper-plane"></i> Отправить подтверждение
+                    </button>
+                </div>
+                
+                <!-- Success Message -->
+                <div class="success-message" id="successMessage">
+                    <div class="success-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>Спасибо за подтверждение!</h3>
+                    <p>Мы получили вашу информацию и будем рады видеть вас на нашей свадьбе!</p>
+                </div>
+                
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <h4 class="contact-title">По всем вопросам:</h4>
+                    <a href="tel:+79002618756" class="phone-number">
+                        <i class="fas fa-phone"></i> +7 (900) 261-87-56
+                    </a>
+                    <p class="contact-note">Александра или Павел (звонить с 10:00 до 22:00)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Countdown Section -->
+    <section class="countdown container">
+        <h2 class="countdown-title">До свадьбы осталось:</h2>
+        <div class="countdown-container">
+            <div class="countdown-item">
+                <div class="countdown-number" id="days">000</div>
+                <div class="countdown-label">дней</div>
+            </div>
+            <div class="countdown-item">
+                <div class="countdown-number" id="hours">00</div>
+                <div class="countdown-label">часов</div>
+            </div>
+            <div class="countdown-item">
+                <div class="countdown-number" id="minutes">00</div>
+                <div class="countdown-label">минут</div>
+            </div>
+            <div class="countdown-item">
+                <div class="countdown-number" id="seconds">00</div>
+                <div class="countdown-label">секунд</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QR Code Section -->
+    <section class="qr-section container">
+        <div class="qr-container">
+            <h3 class="qr-title">Цифровое приглашение</h3>
+            <p class="qr-description">
+                Отсканируйте QR-код, чтобы сохранить приглашение на вашем устройстве или поделиться с другими гостями
+            </p>
+            
+            <!-- QR-код генерируется динамически для текущего URL -->
+            <div class="qr-code">
+                <canvas id="qrCodeCanvas" width="200" height="200"></canvas>
+            </div>
+            
+            <p class="qr-instruction">
+                Наведите камеру телефона на код или сделайте скриншот
+            </p>
+            
+            <button class="submit-btn" id="shareBtn" style="margin-top: 25px;">
+                <i class="fas fa-share-alt"></i> Поделиться приглашением
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p class="footer-text">
+                Мы будем счастливы видеть вас на нашем празднике! Ваше присутствие станет для нас самым дорогим подарком.
+            </p>
+            <p class="footer-text">
+                С любовью, Павел и Александра <span class="heart">❤</span>
+            </p>
+            <div class="floral-divider" style="color: rgba(255,255,255,0.7); font-size: 1.5rem;">
+                ✿ ✿ ✿
+            </div>
+            <p class="copyright">22 сентября 2026 года • Краснодар</p>
+        </div>
+    </footer>
+
+    <!-- QR Code Generation Library -->
+    <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
+    
+    <script>
+        // Countdown Timer
+        function updateCountdown() {
+            const weddingDate = new Date('September 22, 2026 11:30:00').getTime();
+            const now = new Date().getTime();
+            const timeLeft = weddingDate - now;
+            
+            // Calculate days, hours, minutes, seconds
+            const days = Math.floor(timeLeft / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((timeLeft % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((timeLeft % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((timeLeft % (1000 * 60)) / 1000);
+            
+            // Update HTML
+            document.getElementById('days').innerHTML = days.toString().padStart(3, '0');
+            document.getElementById('hours').innerHTML = hours.toString().padStart(2, '0');
+            document.getElementById('minutes').innerHTML = minutes.toString().padStart(2, '0');
+            document.getElementById('seconds').innerHTML = seconds.toString().padStart(2, '0');
+            
+            // If the countdown is over
+            if (timeLeft < 0) {
+                clearInterval(countdownInterval);
+                document.querySelector('.countdown-container').innerHTML = 
+                    "<div class='countdown-title' style='grid-column: 1/-1;'>Свадьба состоялась! Спасибо, что были с нами!</div>";
+            }
+        }
+        
+        // Update countdown every second
+        const countdownInterval = setInterval(updateCountdown, 1000);
+        updateCountdown(); // Initial call
+        
+        // Generate QR Code for the current page URL
+        function generateQRCode() {
+            const canvas = document.getElementById('qrCodeCanvas');
+            const currentUrl = window.location.href;
+            
+            // Generate QR code
+            QRCode.toCanvas(canvas, currentUrl, {
+                width: 200,
+                margin: 1,
+                color: {
+                    dark: '#8a7f8d',
+                    light: '#FFFFFF'
+                }
+            }, function(error) {
+                if (error) console.error(error);
+            });
+        }
+        
+        // Generate QR code when page loads
+        document.addEventListener('DOMContentLoaded', generateQRCode);
+        
+        // Handle confirmation form submission
+        document.getElementById('submitConfirmation').addEventListener('click', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('guestName').value;
+            const phone = document.getElementById('guestPhone').value;
+            const attendance = document.querySelector('input[name="attendance"]:checked');
+            const events = document.querySelectorAll('input[name="events"]:checked');
+            const message = document.getElementById('guestMessage').value;
+            
+            // Simple validation
+            if (!name || !phone || !attendance) {
+                alert('Пожалуйста, заполните обязательные поля (отмечены *)');
+                return;
+            }
+            
+            // Prepare event list
+            let eventsList = [];
+            events.forEach(event => {
+                eventsList.push(event.value === 'ceremony' ? 'Регистрация брака (11:30)' : 'Свадебный ужин (17:00)');
+            });
+            
+            // In a real application, you would send this data to a server
+            // For this example, we'll just show a success message
+            
+            // Show success message
+            const successMessage = document.getElementById('successMessage');
+            const form = document.querySelector('.confirmation-form');
+            
+            // Hide form, show success message
+            form.style.display = 'none';
+            successMessage.style.display = 'block';
+            
+            // Scroll to success message
+            successMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            
+            // Log the data (in real app, send to server)
+            console.log('Confirmation submitted:', {
+                name,
+                phone,
+                attendance: attendance.value,
+                events: eventsList,
+                message,
+                timestamp: new Date().toISOString()
+            });
+            
+            // Send data via WhatsApp (optional)
+            const whatsappMessage = `Приглашение на свадьбу Павла и Александры%0A%0A` +
+                                   `Имя: ${name}%0A` +
+                                   `Телефон: ${phone}%0A` +
+                                   `Присутствие: ${attendance.value === 'yes' ? 'Да' : 'Нет'}%0A` +
+                                   `Мероприятия: ${eventsList.join(', ') || 'Не указано'}%0A` +
+                                   `Сообщение: ${message || 'Нет'}`;
+            
+            // Uncomment to enable WhatsApp sending
+            // window.open(`https://wa.me/79002618756?text=${whatsappMessage}`, '_blank');
+        });
+        
+        // Share functionality
+        document.getElementById('shareBtn').addEventListener('click', function() {
+            if (navigator.share) {
+                navigator.share({
+                    title: 'Приглашение на свадьбу Павла и Александры',
+                    text: 'Приглашаю вас на свадьбу Павла и Александры 22 сентября 2026 года в Краснодаре!',
+                    url: window.location.href,
+                })
+                .then(() => console.log('Успешно поделились'))
+                .catch((error) => console.log('Ошибка при совместном использовании:', error));
+            } else {
+                // Fallback: copy to clipboard
+                navigator.clipboard.writeText(window.location.href)
+                    .then(() => alert('Ссылка скопирована в буфер обмена! Поделитесь ей с гостями.'))
+                    .catch(err => console.log('Ошибка копирования: ', err));
+            }
+        });
+        
+        // Animation on scroll
+        function animateOnScroll() {
+            const elements = document.querySelectorAll('.animate-in');
+            
+            elements.forEach(element => {
+                const elementPosition = element.getBoundingClientRect().top;
+                const screenPosition = window.innerHeight / 1.2;
+                
+                if (elementPosition < screenPosition) {
+                    element.style.opacity = '1';
+                    element.style.transform = 'translateY(0)';
+                }
+            });
+        }
+        
+        // Set initial state for animated elements
+        document.querySelectorAll('.animate-in').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+        });
+        
+        // Listen for scroll events
+        window.addEventListener('scroll', animateOnScroll);
+        // Initial check
+        animateOnScroll();
+        
+        // Phone number formatting
+        document.getElementById('guestPhone').addEventListener('input', function(e) {
+            let value = e.target.value.replace(/\D/g, '');
+            if (value.length > 0) {
+                value = '+7 (' + value.substring(1, 4) + ') ' + value.substring(4, 7) + '-' + value.substring(7, 9) + '-' + value.substring(9, 11);
+            }
+            e.target.value = value;
+        });
+    </script>
+</body>
+</html>
